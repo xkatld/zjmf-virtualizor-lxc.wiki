@@ -7,8 +7,8 @@ chmod 0755 install.sh
 ~~~
 
 ## 2.硬盘设置
+官方只推荐使用lvm：
 ~~~
-# 官方只推荐使用lvm
 pvremove /dev/sdb
 vgcreate vg0 /dev/sdb
 pvs
