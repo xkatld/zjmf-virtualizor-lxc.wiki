@@ -19,4 +19,8 @@
 
 [五、后端安装](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%94%E3%80%81%E5%90%8E%E7%AB%AF%E5%AE%89%E8%A3%85)
 
+[六、魔方插件配置](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E5%85%AD%E3%80%81%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6%E9%85%8D%E7%BD%AE)
+
+[七、常见问题](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%B8%83%E3%80%81%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
 由于文本描述始终有限,插件和服务端本身免费使用,暂时本人不提供免费部署服务。有尝部署30-100,有意或者咨询联系微信号：fsynetcom
