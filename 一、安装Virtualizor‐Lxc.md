@@ -15,3 +15,5 @@ wget -N http://files.virtualizor.com/install.sh
 chmod 0755 install.sh
 ./install.sh email=xxxx@xxx.com kernel=lxc noos=true
 ~~~
+
+没有第二块硬盘的话可以参考[【利用Virtualizor开LXC NAT VPS】](https://blog.dann.top/virtualizor-lxc-nat-vps/)教程。
