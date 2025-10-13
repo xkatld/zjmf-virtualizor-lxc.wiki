@@ -6,9 +6,13 @@
 本程序基于项目Almalinux 8/9最新系统开发，部署请优先使用最新的镜像
 
 [一、安装Virtualizor‐Lxc](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85Virtualizor%E2%80%90Lxc)
+
 [二、伪授权方案](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%8C%E3%80%81%E4%BC%AA%E6%8E%88%E6%9D%83%E6%96%B9%E6%A1%88)
+
 [三、网卡设置方案](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%B8%89%E3%80%81%E7%BD%91%E5%8D%A1%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88)
+
 [四、安装镜像](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E5%9B%9B%E3%80%81%E5%AE%89%E8%A3%85%E9%95%9C%E5%83%8F)
+
 [五、后端安装](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%94%E3%80%81%E5%90%8E%E7%AB%AF%E5%AE%89%E8%A3%85)
 
 由于文本描述始终有限,插件和服务端本身免费使用,暂时本人不提供免费部署服务。有尝部署30-100,有意或者咨询联系微信号：fsynetcom
