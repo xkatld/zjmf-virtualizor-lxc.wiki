@@ -13,5 +13,5 @@ pvs
 ~~~
 wget -N http://files.virtualizor.com/install.sh
 chmod 0755 install.sh
-./install.sh email=xxxx@xxx.com kernel=lxc noos=true
+./install.sh email=xx@xxxx.com kernel=lxc lvg=vg0 noos=true
 ~~~
