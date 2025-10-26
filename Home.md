@@ -15,12 +15,15 @@ bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/r
 ```
 
 [二、伪授权方案](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%8C%E3%80%81%E4%BC%AA%E6%8E%88%E6%9D%83%E6%96%B9%E6%A1%88)
-
-[三、网卡设置方案](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%B8%89%E3%80%81%E7%BD%91%E5%8D%A1%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%A1%88)
-
-[四、安装镜像](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E5%9B%9B%E3%80%81%E5%AE%89%E8%A3%85%E9%95%9C%E5%83%8F)
+```
+bash <(curl -s https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/refs/heads/main/install/virtualizor-tool.sh)
+```
 
 [五、后端安装](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%94%E3%80%81%E5%90%8E%E7%AB%AF%E5%AE%89%E8%A3%85)
+
+```
+bash <(curl -s https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/refs/heads/main/install/virtualizor-api.sh) -v 1.0.0
+```
 
 [六、魔方插件配置](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E5%85%AD%E3%80%81%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6%E9%85%8D%E7%BD%AE)
 
