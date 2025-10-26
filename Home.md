@@ -10,6 +10,9 @@
 视频教程[【Virtualizor-Lxc对接魔方财务】](https://www.bilibili.com/video/BV1nG4UzXECN/)
 
 [一、安装Virtualizor‐Lxc](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85Virtualizor%E2%80%90Lxc)
+```
+bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/refs/heads/main/install/virtualizor.sh)
+```
 
 [二、伪授权方案](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%8C%E3%80%81%E4%BC%AA%E6%8E%88%E6%9D%83%E6%96%B9%E6%A1%88)
 
