@@ -5,8 +5,6 @@
 所有测试开发环境均在Almalinux 9 + Virtualizor-Lxc + 魔方财务系统3.7.5下通过
 本程序基于项目Almalinux 8/9最新系统开发，部署请优先使用最新的镜像
 
-可以根据[【利用Virtualizor开LXC NAT VPS】](https://blog.dann.top/virtualizor-lxc-nat-vps/)教程安装，安装配置好后可以直接跳到五、后端安装。
-
 视频教程[【Virtualizor-Lxc对接魔方财务】](https://www.bilibili.com/video/BV1nG4UzXECN/)
 
 [一、安装Virtualizor‐Lxc](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85Virtualizor%E2%80%90Lxc)
