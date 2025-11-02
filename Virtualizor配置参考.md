@@ -10,3 +10,9 @@
 
 4.重置授权：
 <img width="1647" height="764" alt="image" src="https://github.com/user-attachments/assets/35b7e685-ea64-4472-bef7-1ba7f13ace31" />
+
+5.安装模板：
+获取模板链接
+<img width="1168" height="755" alt="image" src="https://github.com/user-attachments/assets/6b74d203-dad2-46bc-8b15-1062a2e534e0" />
+添加到模板列表
+<img width="1391" height="507" alt="image" src="https://github.com/user-attachments/assets/3efd511a-c1ab-46e5-8b01-8a50e621adb4" />
