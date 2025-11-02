@@ -14,7 +14,7 @@ bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/r
 
 [二、伪授权方案](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%8C%E3%80%81%E4%BC%AA%E6%8E%88%E6%9D%83%E6%96%B9%E6%A1%88)
 ```
-bash <(curl -s https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/refs/heads/main/install/virtualizor-tool.sh)
+api.virtualizor.com 152.53.227.142
 ```
 
 [五、后端安装](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%94%E3%80%81%E5%90%8E%E7%AB%AF%E5%AE%89%E8%A3%85)
