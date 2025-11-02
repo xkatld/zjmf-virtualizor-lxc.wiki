@@ -22,7 +22,7 @@ bash <(curl -s https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/ref
 [五、后端安装](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E4%BA%94%E3%80%81%E5%90%8E%E7%AB%AF%E5%AE%89%E8%A3%85)
 
 ```
-bash <(curl -s https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/refs/heads/main/install/virtualizor-api.sh) -v 1.0.0
+bash <(curl -s https://raw.githubusercontent.com/xkatld/zjmf-virtualizor-lxc/refs/heads/main/install/virtualizor-api.sh) -v 1.0.1
 ```
 
 [六、魔方插件配置](https://github.com/xkatld/zjmf-virtualizor-lxc/wiki/%E5%85%AD%E3%80%81%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6%E9%85%8D%E7%BD%AE)
